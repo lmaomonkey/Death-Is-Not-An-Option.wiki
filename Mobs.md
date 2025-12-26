@@ -180,3 +180,23 @@ Lv19 – ❤️ 175 | ⚔️ 44 | ☠️ | 🌀
 Lv20 – ❤️ 205 | ⚔️ 50 | ☠️ | 🧱  
 
 </details>
+
+## Skeleton Horse Rider (Boss)  
+<img width="100" height="100" alt="Başlıksız44_20251226212255" src="https://github.com/user-attachments/assets/f431ecc0-6009-4b17-a29b-e3774aba54f9" />
+
+A fearsome mounted boss that dominates the battlefield with relentless attacks, high mobility, and overwhelming presence.
+
+### Spawn Info
+- This boss can only appear **after the 10-minute mark**.
+- Only one can exist at a time.
+
+<details open>
+<summary>📈 Boss Stats</summary>
+
+Lv1  – ❤️ 250  | ⚔️ 25  
+Lv2  – ❤️ 300  | ⚔️ 30  
+Lv3  – ❤️ 360  | ⚔️ 36  
+Lv4  – ❤️ 430  | ⚔️ 42  
+Lv5  – ❤️ 510  | ⚔️ 48 | ⚡ 
+
+</details>

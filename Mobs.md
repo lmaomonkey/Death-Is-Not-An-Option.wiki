@@ -11,11 +11,13 @@ A basic enemy commonly encountered during the early stages of the game.
 Target: Player, Villager    
 Health: 10 ❤️      
 Attack: 2 ⚔️    
-Speed: Medium 🚶
+Speed: Medium 🚶     
 
 🛡 Physical Resistance: None      
-💠 Magic Resistance: None
+💠 Magic Resistance: None   
 
+Drops: 2 Bronze Coins 
+  
 </details>
 
 ## Skeleton       
@@ -26,14 +28,15 @@ A fragile but aggressive enemy that relies on swift attacks and relentless press
 <details>
 <summary>📈 Stats</summary>
 
-📈 Stats
-Target: Player, Villager    
+Target: Player, Villager      
 Health: 6 ❤️     
 Attack: 2 ⚔️     
-Speed: Fast 🏃
+Speed: Fast 🏃    
 
-🛡 Physical Resistance: None
+🛡 Physical Resistance: None       
 💠 Magic Resistance: None
+
+Drops: 2 Bronze Coins   
 
 </details>
 
@@ -42,34 +45,19 @@ Speed: Fast 🏃
 
 A ranged enemy that pressures the player from a distance, usually roaming alone.
 
-Spawn Info
-- This mob can be encountered at any time during the game.
-- Becomes more common from **early-mid game onward**.
-
 <details>
-<summary>📈 Level Stats</summary>
+<summary>📈 Stats</summary>
 
-Lv1  – ❤️ 6  | ⚔️ 3  
-Lv2  – ❤️ 8  | ⚔️ 4  
-Lv3  – ❤️ 10 | ⚔️ 5  
-Lv4  – ❤️ 12 | ⚔️ 6  
-Lv5  – ❤️ 14 | ⚔️ 7  
-Lv6  – ❤️ 16 | ⚔️ 9  
-Lv7  – ❤️ 18 | ⚔️ 11  
-Lv8  – ❤️ 22 | ⚔️ 13  
-Lv9  – ❤️ 26 | ⚔️ 16  
-Lv10 – ❤️ 30 | ⚔️ 18 | 🎯  
-Lv11 – ❤️ 36 | ⚔️ 20 | 🎯  
-Lv12 – ❤️ 42 | ⚔️ 22 | 🎯  
-Lv13 – ❤️ 48 | ⚔️ 24 | 🎯  
-Lv14 – ❤️ 56 | ⚔️ 26 | 🎯  
-Lv15 – ❤️ 64 | ⚔️ 28 | 🎯  
-Lv16 – ❤️ 72 | ⚔️ 32 | 🎯  
-Lv17 – ❤️ 82 | ⚔️ 36 | 🎯  
-Lv18 – ❤️ 92 | ⚔️ 42 | 🎯  
-Lv19 – ❤️ 105 | ⚔️ 48 | 🎯  
-Lv20 – ❤️ 120 | ⚔️ 60 | 🎯 | ⚡  
+Target: Player, Villager    
+Health: 6 ❤️      
+Attack: 4 ⚔️    
+Speed: Medium 🚶     
 
+🛡 Physical Resistance: None      
+💠 Magic Resistance: None   
+
+Drops: 3 Bronze Coins 
+  
 </details>
 
 ## Spider Rider  

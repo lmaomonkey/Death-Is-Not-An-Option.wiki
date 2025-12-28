@@ -140,3 +140,17 @@ Speed: Fast 🏃
 Drops: 30 Bronze Coin   
 
 </details>
+
+## The Hollow
+
+Fires arrows at a much higher rate than standard archers.
+
+📈 Stats
+Target: Player, Villager
+Health: 8 ❤️
+Attack: 5 ⚔️
+Attack Speed: x1.2 🗡
+Speed: Medium 🚶
+🛡 Physical Resistance: None
+💠 Magic Resistance: None
+Drops: 🟤 4 Bronze Coins

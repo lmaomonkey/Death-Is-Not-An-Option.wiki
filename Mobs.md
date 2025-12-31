@@ -10,7 +10,7 @@ A basic enemy commonly encountered during the early stages of the game.
 
 Target: Player, Villager    
 Health: 10 ❤️      
-Attack: 2 ⚔️    
+Attack: 2 ⚔️ (1 Heart)   
 Speed: Medium 🚶     
 
 🛡 Physical Resistance: None      
